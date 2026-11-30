@@ -1,7 +1,7 @@
 {
   "name": "Q4 Charging Costs",
   "short_name": "Q4 Charging",
-  "start_url": "./#add",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#1f45ff",
   "theme_color": "#1f45ff",
