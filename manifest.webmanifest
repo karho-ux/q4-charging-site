@@ -1,6 +1,6 @@
 {
-  "name": "Q4 Charging Costs",
-  "short_name": "Q4 Charging",
+  "name": "EV Charging Costs",
+  "short_name": "EV Charging",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#1f45ff",
